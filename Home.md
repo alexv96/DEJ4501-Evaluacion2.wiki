@@ -13,5 +13,5 @@ La cadena de Farmacia Cruz Negra, quiere implementar un gestor que permita agreg
 * JSTL.
 
 # Capturas del Proyecto
-https://ibb.co/vP4Kz4W
-https://ibb.co/Jn32fVm
+<img src="https://i.ibb.co/MVk3NkH/Agregar.png" alt="Agregar" border="0">
+<img src="https://i.ibb.co/Q9Dn2Lp/listar.png" alt="listar" border="0"></a><br />
